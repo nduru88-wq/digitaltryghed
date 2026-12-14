@@ -1,1 +1,325 @@
-<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Digital Tryghed – digitale hjælpemidler til mennesker med demens og deres pårørende."><title>Forside | Digital Tryghed</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><script src="assets/script.js" defer></script></head><body><a class="skip" href="#main">Gå til indhold</a><header><div class="wrap top"><a class="brand" href="index.html"><span class="mark">✳</span> Digital Tryghed</a><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Hovedmenu"><a href="index.html" aria-current="page">Forside</a><a href="hjaelpemidler.html">Hjælpemidler</a><a href="telefon.html">En enklere telefon</a><a href="vejledninger.html">Vejledninger</a><a href="om.html">Om projektet</a><a href="kontakt.html">Kontakt</a></nav></div></header><main id="main" class="wrap"><section class="hero"><div><p class="eyebrow">Teknologi med mennesket i centrum</p><h1>Når teknologi gør hverdagen lidt lettere</h1><p class="lead">Digitale hjælpemidler, der kan understøtte selvstændighed, genkendelighed og tryghed for mennesker med demens.</p><a class="button" href="hjaelpemidler.html">Se hjælpemidlerne</a></div><img src="assets/forside-tablet.webp" alt="Ældre mand bruger en tablet med store, enkle ikoner" width="1536" height="1024" style="width:100%;height:auto;border-radius:16px;display:block"></section><section class="section"><h2>Digitale hjælpemidler</h2><div class="cards"><a class="tile" href="infotavle.html"><span class="symbol" aria-hidden="true">▦</span><h3>Digital infotavle</h3><p>Overblik over dagen, aftaler og tid.</p><span class="more">Læs mere →</span></a><a class="tile" href="billedramme.html"><span class="symbol" aria-hidden="true">▧</span><h3>Digital billedramme</h3><p>Genkendelige billeder og gode minder.</p><span class="more">Læs mere →</span></a><a class="tile" href="videoramme.html"><span class="symbol" aria-hidden="true">▷</span><h3>Videoramme</h3><p>Personlige videohilsner fra familien.</p><span class="more">Læs mere →</span></a><a class="tile" href="goeremaal.html"><span class="symbol" aria-hidden="true">☷</span><h3>Daglige gøremål</h3><p>Visuel hjælp til hverdagens opgaver.</p><span class="more">Læs mere →</span></a><a class="tile" href="radio.html"><span class="symbol" aria-hidden="true">♫</span><h3>Enkel radio</h3><p>Radiokanaler med få, tydelige knapper.</p><span class="more">Læs mere →</span></a><a class="tile" href="billedtelefon.html"><span class="symbol" aria-hidden="true">☎</span><h3>Billedtelefon</h3><p>Ring op ved hjælp af billeder.</p><span class="more">Læs mere →</span></a></div></section><section class="section"><h2>En enklere digital hverdag</h2><div class="split"><div><p>En almindelig telefon eller tablet kan tilpasses, så kun de vigtigste funktioner er synlige.</p><a class="button secondary" href="telefon.html">Læs om en enklere telefon</a></div><img src="assets/telefon-foer-efter.webp" alt="Illustration af en enkel tablet og en almindelig telefon sammenlignet med en forenklet telefon" width="1536" height="1024" loading="lazy" style="width:100%;height:auto;border-radius:16px;display:block"></div></section><section class="section"><h2>Hvem er hjemmesiden til?</h2><p>Til pårørende, fagpersoner og andre, der ønsker at gøre digitale løsninger mere tilgængelige.</p></section></main><footer><div class="wrap foot"><div><strong>Digital Tryghed</strong><p>Enklere teknologi. En tryggere hverdag.</p></div><div><a href="om.html">Om projektet</a> · <a href="kontakt.html">Kontakt</a><p>Et projekt under udvikling.</p></div></div></footer></body></html>
+
+<!doctype html>
+<html lang="da">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Digital Tryghed – digitale hjælpemidler til mennesker med demens og deres pårørende.">
+
+    <title>Forside | Digital Tryghed</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <script src="assets/script.js" defer></script>
+
+    <style>
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        @media (max-width: 1000px) {
+            .cards {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a class="skip" href="#main">Gå til indhold</a>
+
+    <header>
+        <div class="wrap top">
+
+            <a class="brand" href="index.html">
+                <span class="mark">✳</span> Digital Tryghed
+            </a>
+
+            <button class="menu" aria-expanded="false" aria-controls="nav">
+                Menu
+            </button>
+
+            <nav id="nav" aria-label="Hovedmenu">
+                <a href="index.html" aria-current="page">Forside</a>
+                <a href="hjaelpemidler.html">Hjælpemidler</a>
+                <a href="telefon.html">En enklere telefon</a>
+                <a href="vejledninger.html">Vejledninger</a>
+                <a href="om.html">Om projektet</a>
+                <a href="kontakt.html">Kontakt</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main" class="wrap">
+
+        <!-- Forside -->
+
+        <section class="hero">
+
+            <div>
+                <p class="eyebrow">
+                    Teknologi med mennesket i centrum
+                </p>
+
+                <h1>Når teknologi gør hverdagen lidt lettere</h1>
+
+                <p class="lead">
+                    Digitale hjælpemidler, der kan understøtte
+                    selvstændighed, genkendelighed og tryghed
+                    for mennesker med demens.
+                </p>
+
+                <a class="button" href="hjaelpemidler.html">
+                    Se hjælpemidlerne
+                </a>
+            </div>
+
+            <img
+                src="assets/forside-tablet.webp"
+                alt="Ældre mand bruger en tablet med store, enkle ikoner"
+                width="1536"
+                height="1024"
+                style="width:100%;height:auto;border-radius:16px;display:block"
+            >
+
+        </section>
+
+        <!-- Digitale hjælpemidler -->
+
+        <section class="section">
+
+            <h2>Digitale hjælpemidler</h2>
+
+            <div class="cards">
+
+                <!-- 1. Beskeder -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/aes-beskeder/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">✉</span>
+
+                    <h3>Beskeder</h3>
+
+                    <p>Enkel og overskuelig visning af beskeder.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 2. Billedtelefon -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/aes-telefon/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">☎</span>
+
+                    <h3>Billedtelefon</h3>
+
+                    <p>Ring op ved hjælp af billeder.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 3. Digitalt ur -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/vh-klokken/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">◷</span>
+
+                    <h3>Digitalt ur</h3>
+
+                    <p>Tydelig visning af dato og klokkeslæt.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 4. Digital billedramme -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/aes-billeder/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">▧</span>
+
+                    <h3>Digital billedramme</h3>
+
+                    <p>Genkendelige billeder og gode minder.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 5. Vejret -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/vh-vejr/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">☀</span>
+
+                    <h3>Vejret</h3>
+
+                    <p>Enkelt og overskueligt vejroverblik.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 6. Netværk -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/aes-netvaerk/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">♧</span>
+
+                    <h3>Netværk</h3>
+
+                    <p>Overblik over familie og nære relationer.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 7. Vejledning -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/aes-vejledning/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">☷</span>
+
+                    <h3>Vejledning</h3>
+
+                    <p>Enkle vejledninger til hverdagens opgaver.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+                <!-- 8. Enkel radio -->
+
+                <a class="tile"
+                   href="https://specialminds3-blip.github.io/aes-radio/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="symbol" aria-hidden="true">♫</span>
+
+                    <h3>Enkel radio</h3>
+
+                    <p>Radiokanaler med få, tydelige knapper.</p>
+
+                    <span class="more">Åbn hjælpemiddel →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- En enklere digital hverdag -->
+
+        <section class="section">
+
+            <h2>En enklere digital hverdag</h2>
+
+            <div class="split">
+
+                <div>
+
+                    <p>
+                        En almindelig telefon eller tablet kan
+                        tilpasses, så kun de vigtigste funktioner
+                        er synlige.
+                    </p>
+
+                    <a class="button secondary" href="telefon.html">
+                        Læs om en enklere telefon
+                    </a>
+
+                </div>
+
+                <img
+                    src="assets/telefon-foer-efter.webp"
+                    alt="Illustration af en enkel tablet og en almindelig telefon sammenlignet med en forenklet telefon"
+                    width="1536"
+                    height="1024"
+                    loading="lazy"
+                    style="width:100%;height:auto;border-radius:16px;display:block"
+                >
+
+            </div>
+
+        </section>
+
+        <!-- Hvem er hjemmesiden til? -->
+
+        <section class="section">
+
+            <h2>Hvem er hjemmesiden til?</h2>
+
+            <p>
+                Til pårørende, fagpersoner og andre, der ønsker
+                at gøre digitale løsninger mere tilgængelige.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="wrap foot">
+
+            <div>
+
+                <strong>Digital Tryghed</strong>
+
+                <p>Enklere teknologi. En tryggere hverdag.</p>
+
+            </div>
+
+            <div>
+
+                <a href="om.html">Om projektet</a>
+                ·
+                <a href="kontakt.html">Kontakt</a>
+
+                <p>Et projekt under udvikling.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
